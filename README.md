@@ -2,7 +2,7 @@
 
 [![My Skills](https://skillicons.dev/icons?i=java,docker,maven,git,github,powershell,postman)](https://skillicons.dev)
 \
-[![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/USER/REPO/actions)
+[![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
 
 ## Dependancies POM.xml
 ```
