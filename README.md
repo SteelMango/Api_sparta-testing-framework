@@ -5,12 +5,14 @@ RestAssured API testing framework that automatically tests the API endpoints fro
 </p>
 
 <div align="center">
+
 [![Build](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml/badge.svg)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
 ![Docker](https://img.shields.io/badge/Docker-1.00.0-blue)
 ![Java](https://img.shields.io/badge/Java-26-blue)
 ![Maven](https://img.shields.io/badge/Maven-3.10.2-blue)
 ![Postman](https://img.shields.io/badge/Postman-12.38.6-blue)
 ![Git](https://img.shields.io/badge/Git-2.45.1-blue)
+
 </div>
 
 ## Quick Start
