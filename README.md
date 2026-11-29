@@ -49,10 +49,10 @@ Alternatively, the framework can be tested through GitHub Actions -> https://git
 
 ✅ Covered  ❌ Not covered  ➖ Not applicable (no input to validate)
 
-## Testing Approach 
-1. Once the Docker container is running with Docker Desktop, I go over the Swagger UI documentation. On the docs, I observe how each endpoint works; what is the expected status code for a valid response? how about the status code for an invalid response?
-   2. I also observe the different HTTP request methods associated with the endpoints and made sure that all of the methods are covered in the user stories.
-   3. Sometimes Swagger UI will not provide enough information about the API, so I use Postman to futher investigate the behaviour of the APIs.
-2. On Intelij, I create seperate files per endpoint. The endpoint file will contain a feature file per HTTP request method.
-   3. In these files, the user stories will live here. Each feature file aims to have both HAPPY and SAD paths. In some cases there are endpoints that do not request a parameter or query, so they return a full collection of information.
-   4. In the Stepdefs, the logic will be written down using assertEquals
+### How to Contribute
+1. Create a new branch, do not pull request into main if the code is incomplete or not working
+2. Defects found should be added to the GitHub Issues with defect id,date,reported by,Severity,expected result and actual result, priority, enviroment, description, screenshots and steps to reproduce
+3. New Gherkins should be added in the /test/resources/ and in its respected folder
+4. New Stepdefs should be added in the /java/steps and in its respected folder
+5. Try not to duplicate methods in /steps
+6. Method and variables are in camel case e.g. helloWorld or chickenNuggets not hello_world, HelloWorld

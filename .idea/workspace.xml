@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b2eccdef-68a9-4fe7-be3b-345c6a4c1fd2" name="Changes" comment="DOC: Readme removed pom">
-      <change afterPath="$PROJECT_DIR$/img_1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img_2.png" afterDir="false" />
+    <list default="true" id="b2eccdef-68a9-4fe7-be3b-345c6a4c1fd2" name="Changes" comment="DOC: Readme updates">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASPNET_API_Test_Report.md" beforeDir="false" afterPath="$PROJECT_DIR$/ASPNET_API_Test_Report.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,61 +43,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0004850470217173" />
-      <entry key="S2" value="1.2062869178895164" />
-      <entry key="S5" value="1.9463460540259239" />
-      <entry key="S10" value="2.661110227219778" />
-      <entry key="S30" value="3.5226840176255902" />
-      <entry key="S60" value="4.147919302956842" />
-      <entry key="M2" value="6.121099250308839" />
-      <entry key="M5" value="23.253510919655685" />
-      <entry key="M10" value="58.440952685493755" />
-      <entry key="M15" value="88.32565088725042" />
-      <entry key="M30" value="152.31143712543718" />
-      <entry key="H1" value="252.04868140091028" />
-      <entry key="H2" value="458.5501090033085" />
-      <entry key="H4" value="811.1452037265062" />
-      <entry key="D1" value="1649.131253707662" />
-      <entry key="W1" value="1907.7763512631075" />
+      <entry key="MS100" value="1.000001003635532" />
+      <entry key="MS500" value="1.1100856390154936" />
+      <entry key="S2" value="2.7163080495750846" />
+      <entry key="S5" value="4.93099837537069" />
+      <entry key="S10" value="8.244924709603744" />
+      <entry key="S30" value="21.02104279707862" />
+      <entry key="S60" value="37.07250988399295" />
+      <entry key="M2" value="61.63937744418299" />
+      <entry key="M5" value="103.00372164701928" />
+      <entry key="M10" value="146.15032904767938" />
+      <entry key="M15" value="180.62928646886604" />
+      <entry key="M30" value="255.46767831035726" />
+      <entry key="H1" value="364.8401992108889" />
+      <entry key="H2" value="576.0763150395567" />
+      <entry key="H4" value="933.1046377081251" />
+      <entry key="D1" value="1789.7571901927095" />
+      <entry key="W1" value="2056.2290928598804" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="7.944833778461633E-127" />
-      <entry key="S5" value="5.100247141616005E-51" />
-      <entry key="S10" value="1.055483387239967E-25" />
-      <entry key="S30" value="9.193088129640348E-9" />
-      <entry key="S60" value="1.6423945005983702E-4" />
-      <entry key="M2" value="0.022131540018629884" />
-      <entry key="M5" value="0.42069727535484225" />
-      <entry key="M10" value="1.1279590901958947" />
-      <entry key="M15" value="1.5967237659130664" />
-      <entry key="M30" value="2.962380799412827" />
-      <entry key="H1" value="12.534674883138274" />
-      <entry key="H2" value="54.477176840022786" />
-      <entry key="H4" value="139.63608053254708" />
-      <entry key="D1" value="340.71225307216616" />
-      <entry key="W1" value="400.87533412782415" />
+      <entry key="S2" value="6.088297700056845E-231" />
+      <entry key="S5" value="1.1517431739532622E-92" />
+      <entry key="S10" value="1.5861111388106666E-46" />
+      <entry key="S30" value="1.0529849431195225E-15" />
+      <entry key="S60" value="5.558503084498868E-8" />
+      <entry key="M2" value="4.0714754428209277E-4" />
+      <entry key="M5" value="0.08508750185547341" />
+      <entry key="M10" value="0.5072725773722662" />
+      <entry key="M15" value="0.9372637362811639" />
+      <entry key="M30" value="2.2696395800456064" />
+      <entry key="H1" value="10.971628150711448" />
+      <entry key="H2" value="50.96753105424717" />
+      <entry key="H4" value="135.06323622839355" />
+      <entry key="D1" value="338.82673382443585" />
+      <entry key="W1" value="400.5576563329614" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526379980439373" />
-      <entry key="MS500" value="0.9908239011796565" />
-      <entry key="S2" value="1.2034353272586946" />
-      <entry key="S5" value="1.9445892974208454" />
-      <entry key="S10" value="2.6599344475037077" />
-      <entry key="S30" value="3.5221718065892773" />
-      <entry key="S60" value="4.147776807924322" />
-      <entry key="M2" value="6.14276893956201" />
-      <entry key="M5" value="23.672076653484165" />
-      <entry key="M10" value="59.56606961937525" />
-      <entry key="M15" value="89.91962736306088" />
-      <entry key="M30" value="155.27097118006867" />
-      <entry key="H1" value="264.57622990828537" />
-      <entry key="H2" value="513.0109289039881" />
-      <entry key="H4" value="950.7599354629011" />
-      <entry key="D1" value="1989.834695974467" />
-      <entry key="W1" value="2308.650200394695" />
+      <entry key="MS100" value="0.9726559039769344" />
+      <entry key="MS500" value="1.1036643889202857" />
+      <entry key="S2" value="2.711519847207717" />
+      <entry key="S5" value="4.927223909985659" />
+      <entry key="S10" value="8.241654075366753" />
+      <entry key="S30" value="21.018174795365507" />
+      <entry key="S60" value="37.06989288115633" />
+      <entry key="M2" value="61.6374821736423" />
+      <entry key="M5" value="103.08684019314472" />
+      <entry key="M10" value="146.65537134282405" />
+      <entry key="M15" value="181.56425242863287" />
+      <entry key="M30" value="257.73476606883685" />
+      <entry key="H1" value="375.8053965612678" />
+      <entry key="H2" value="627.0284443975808" />
+      <entry key="H4" value="1068.147174495564" />
+      <entry key="D1" value="2128.5751536022126" />
+      <entry key="W1" value="2456.7852641760546" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,43 +112,43 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.tokenHelper.executor": "Run",
-    "Cucumber Java.Feature: delete_idSpartan.executor": "Run",
-    "Cucumber Java.Feature: get_idCourse.executor": "Run",
-    "Cucumber Java.Feature: post_spartan.executor": "Run",
-    "Cucumber Java.Feature: put_spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 009] Deleting a non-existent spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 010] Successfully deleting a spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 011] Get Spartan information based off valid id.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 013] Able to sucessfully get all spartan information.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 014] Successfully creates a new spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 015] Create a spartan with an already existing id.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 016] Update a valid Spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 017] Update an invalid Spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC-01] Valid details allows login.executor": "Run",
-    "Cucumber Java.Scenario: [TC-02] Invalid details prevents login.executor": "Run",
-    "Cucumber Java.Scenario: [TC-03] Successfully Check courses.executor": "Run",
-    "Cucumber Java.Scenario: [TC-04] Using letters.executor": "Run",
-    "Cucumber Java.Scenario: [TC-05] Using negative number.executor": "Run",
-    "Cucumber Java.Scenario: [TC-06] Using invalid character.executor": "Run",
-    "Cucumber Java.Scenario: [TC-07] Find course with invalid ID.executor": "Run",
-    "Cucumber Java.Scenario: [TC-08] Find course with valid ID.executor": "Run",
-    "JUnit.features in Api-Test-Framework.executor": "Run",
-    "JUnit.resources in Api-Test-Framework.executor": "Run",
-    "Maven.Api-Test-Framework [test].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "git.auto.fetch.suggestion.counter": "1",
-    "kotlin-language-version-configured": "true",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "MavenSettings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.tokenHelper.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: delete_idSpartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: get_idCourse.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: post_spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: put_spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 009] Deleting a non-existent spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 010] Successfully deleting a spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 011] Get Spartan information based off valid id.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 013] Able to sucessfully get all spartan information.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 014] Successfully creates a new spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 015] Create a spartan with an already existing id.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 016] Update a valid Spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 017] Update an invalid Spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-01] Valid details allows login.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-02] Invalid details prevents login.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-03] Successfully Check courses.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-04] Using letters.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-05] Using negative number.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-06] Using invalid character.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-07] Find course with invalid ID.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-08] Find course with valid ID.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.features in Api-Test-Framework.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.resources in Api-Test-Framework.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Api-Test-Framework [test].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;1&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="JUnit.resources in Api-Test-Framework">
     <configuration name="Scenario: [TC - 014] Successfully creates a new spartan" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="7" />
@@ -277,7 +276,6 @@
     <MESSAGE value="DOC: updated yml file and depedancy managment" />
     <MESSAGE value="fix: added defect tags" />
     <MESSAGE value="fix: added defect tag on maven" />
-    <MESSAGE value="DOC: Readme updates" />
     <MESSAGE value="DOC: Readme updates for dependancies" />
     <MESSAGE value="DOC: Readme added the link to the github actions to badge" />
     <MESSAGE value="DOC: Readme changes" />
@@ -286,7 +284,8 @@
     <MESSAGE value="DOC: Readme addition" />
     <MESSAGE value="DOC: Readme div error" />
     <MESSAGE value="DOC: Readme removed pom" />
-    <option name="LAST_COMMIT_MESSAGE" value="DOC: Readme removed pom" />
+    <MESSAGE value="DOC: Readme updates" />
+    <option name="LAST_COMMIT_MESSAGE" value="DOC: Readme updates" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
