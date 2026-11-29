@@ -1,6 +1,7 @@
 # Api_sparta-testing-framework
 
 [![My Skills](https://skillicons.dev/icons?i=java,docker,maven,git,github,powershell,postman)](https://skillicons.dev)
+\
 [![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/USER/REPO/actions)
 ## Testing Approach 
 1. Once the Docker container is running with Docker Desktop, I go over the Swagger UI documentation. On the docs, I observe how each endpoint works; what is the expected status code for a valid response? how about the status code for an invalid response?
