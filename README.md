@@ -1,4 +1,4 @@
-# Api_sparta-testing-framework
+<h1 align="center">Api_sparta-testing-framework</h1>
 
 [![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
 \
