@@ -1,7 +1,7 @@
 <h1 align="center">Api_sparta-testing-framework</h1>
 
 [![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
-[![Docker](https://img.shields.io/badge/Docker-1.00.0_like-blue)]
+[![Docker](https://img.shields.io/badge/Docker-1.00.0_-blue)]
 \
 [![My Skills](https://skillicons.dev/icons?i=java,docker,maven,git,github,powershell,postman)](https://skillicons.dev)
 
