@@ -17,6 +17,11 @@ RestAssured API testing framework that automatically tests the API endpoints fro
 
 ## Quick Start
 ```
+# Clone the Repo
+https://github.com/SteelMango/Api_sparta-testing-framework.git
+```
+
+```
 # Builds the Docker image and then runs the container
 docker build -t spartaacademyapi Api-Test-Framework/src/main/resources/SpartaAcademyApp/SpartaAcademyAPI
 # On Docker Desktop, if the image has already been built, the container can be run by pressing the 'Run' button under the image name 'spartaacademyapi'
