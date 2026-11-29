@@ -5,6 +5,7 @@
 [![Java](https://img.shields.io/badge/Java-26-blue)]
 [![Maven](https://img.shields.io/badge/Maven-3.10.2-blue)]
 [![Postman](https://img.shields.io/badge/Postman-12.38.6-blue)]
+[![Git](https://img.shields.io/badge/Git-2.45.1-blue)]
 \
 [![My Skills](https://skillicons.dev/icons?i=java,docker,maven,git,github,powershell,postman)](https://skillicons.dev)
 
