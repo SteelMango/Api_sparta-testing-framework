@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b2eccdef-68a9-4fe7-be3b-345c6a4c1fd2" name="Changes" comment="DOC: Readme addition" />
+    <list default="true" id="b2eccdef-68a9-4fe7-be3b-345c6a4c1fd2" name="Changes" comment="DOC: Readme div error">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -39,61 +42,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.019103771574936" />
-      <entry key="MS500" value="1.482365067281114" />
-      <entry key="S2" value="2.767939472956152" />
-      <entry key="S5" value="5.444673701628271" />
-      <entry key="S10" value="8.244052748157433" />
-      <entry key="S30" value="13.5678693994436" />
-      <entry key="S60" value="17.9624794135584" />
-      <entry key="M2" value="22.875064870232514" />
-      <entry key="M5" value="38.230907132304495" />
-      <entry key="M10" value="63.68730386519092" />
-      <entry key="M15" value="84.28918060613415" />
-      <entry key="M30" value="129.83783303445674" />
-      <entry key="H1" value="216.94694517869277" />
-      <entry key="H2" value="418.8189394746774" />
-      <entry key="H4" value="766.2808308154383" />
-      <entry key="D1" value="1578.3341006949297" />
-      <entry key="W1" value="1825.9552790515302" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000002037715137" />
+      <entry key="S2" value="1.0854491432960316" />
+      <entry key="S5" value="2.3605976784135603" />
+      <entry key="S10" value="6.294932006166543" />
+      <entry key="S30" value="20.694259589143126" />
+      <entry key="S60" value="33.36142277187484" />
+      <entry key="M2" value="49.01839191889295" />
+      <entry key="M5" value="76.37069809593119" />
+      <entry key="M10" value="107.86597858592009" />
+      <entry key="M15" value="131.89347846677458" />
+      <entry key="M30" value="183.11780337318044" />
+      <entry key="H1" value="273.53457866897315" />
+      <entry key="H2" value="476.27326527929654" />
+      <entry key="H4" value="825.0511800256394" />
+      <entry key="D1" value="1645.163546033999" />
+      <entry key="W1" value="1896.266406483723" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.2697062918758216E-254" />
-      <entry key="S10" value="1.1896178650577063E-127" />
-      <entry key="S30" value="6.690401143871129E-43" />
-      <entry key="S60" value="1.1264206316615479E-21" />
-      <entry key="M2" value="4.713457258260107E-11" />
-      <entry key="M5" value="1.1200023491201285E-4" />
-      <entry key="M10" value="0.015035710778359615" />
-      <entry key="M15" value="0.08333650865005755" />
-      <entry key="M30" value="1.1803324793902992" />
-      <entry key="H1" value="12.130536621469203" />
-      <entry key="H2" value="56.99082420792912" />
-      <entry key="H4" value="143.56555480346117" />
-      <entry key="D1" value="340.47885294156606" />
-      <entry key="W1" value="398.3388345280615" />
+      <entry key="MS500" value="1.0168921768753235E-93" />
+      <entry key="S2" value="6.527014582205958E-24" />
+      <entry key="S5" value="7.472107788761031E-10" />
+      <entry key="S10" value="4.039962702415602E-5" />
+      <entry key="S30" value="0.0667477670132893" />
+      <entry key="S60" value="0.44255284916620896" />
+      <entry key="M2" value="1.1488291977532747" />
+      <entry key="M5" value="2.042054041062391" />
+      <entry key="M10" value="2.4850899581954993" />
+      <entry key="M15" value="2.703516140347689" />
+      <entry key="M30" value="3.854699014593276" />
+      <entry key="H1" value="14.298414023009324" />
+      <entry key="H2" value="58.18378774934505" />
+      <entry key="H4" value="144.30831263551963" />
+      <entry key="D1" value="342.58633467067637" />
+      <entry key="W1" value="401.18959515595566" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9909805100279074" />
-      <entry key="MS500" value="1.4728413541394598" />
-      <entry key="S2" value="2.76303256947271" />
-      <entry key="S5" value="5.440691368256856" />
-      <entry key="S10" value="8.241007853974832" />
-      <entry key="S30" value="13.566175291050016" />
-      <entry key="S60" value="17.961349277056744" />
-      <entry key="M2" value="22.874340427423945" />
-      <entry key="M5" value="38.23051340911089" />
-      <entry key="M10" value="63.701825308873595" />
-      <entry key="M15" value="84.3718959928039" />
-      <entry key="M30" value="131.01646990455865" />
-      <entry key="H1" value="229.07003736319035" />
-      <entry key="H2" value="475.7923328155049" />
-      <entry key="H4" value="909.8242691389967" />
-      <entry key="D1" value="1918.804120064141" />
-      <entry key="W1" value="2224.2926338384477" />
+      <entry key="MS100" value="0.9592641193252643" />
+      <entry key="MS500" value="0.9917187520656999" />
+      <entry key="S2" value="1.0832100083972427" />
+      <entry key="S5" value="2.358739845824474" />
+      <entry key="S10" value="6.292531519946055" />
+      <entry key="S30" value="20.75551888231642" />
+      <entry key="S60" value="33.79234161826257" />
+      <entry key="M2" value="50.15327116075514" />
+      <entry key="M5" value="78.40294776648753" />
+      <entry key="M10" value="110.34495874904103" />
+      <entry key="M15" value="134.59242775763133" />
+      <entry key="M30" value="186.9688339080025" />
+      <entry key="H1" value="287.82488004359635" />
+      <entry key="H2" value="534.439591079997" />
+      <entry key="H4" value="969.3374334112409" />
+      <entry key="D1" value="1987.7410220714964" />
+      <entry key="W1" value="2297.454515569882" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -145,7 +148,7 @@
     "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
-  <component name="RunManager" selected="Cucumber Java.Scenario: [TC-05] Using negative number">
+  <component name="RunManager" selected="JUnit.resources in Api-Test-Framework">
     <configuration name="Scenario: [TC - 014] Successfully creates a new spartan" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="7" />
       <option name="FILE_PATH" value="$PROJECT_DIR$/Api-Test-Framework/src/test/resources/features/spartans/post_spartan.feature" />
@@ -221,11 +224,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.resources in Api-Test-Framework" />
         <item itemvalue="Cucumber Java.Scenario: [TC-05] Using negative number" />
         <item itemvalue="Cucumber Java.Scenario: [TC - 014] Successfully creates a new spartan" />
         <item itemvalue="Cucumber Java.Scenario: [TC - 015] Create a spartan with an already existing id" />
         <item itemvalue="JUnit.features in Api-Test-Framework" />
-        <item itemvalue="JUnit.resources in Api-Test-Framework" />
       </list>
     </recent_temporary>
   </component>
@@ -279,7 +282,8 @@
     <MESSAGE value="DOC: Readme changes badges docker" />
     <MESSAGE value="DOC: Readme changes badges colour change" />
     <MESSAGE value="DOC: Readme addition" />
-    <option name="LAST_COMMIT_MESSAGE" value="DOC: Readme addition" />
+    <MESSAGE value="DOC: Readme div error" />
+    <option name="LAST_COMMIT_MESSAGE" value="DOC: Readme div error" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
