@@ -2,6 +2,9 @@
 
 [![Build](https://img.shields.io/badge/build-passing-blue)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
 [![Docker](https://img.shields.io/badge/Docker-1.00.0_-blue)]
+[![Java](https://img.shields.io/badge/Java-26-blue)]
+[![Maven](https://img.shields.io/badge/Maven-3.10.2-blue)]
+[![Postman](https://img.shields.io/badge/Postman-12.38.6-blue)]
 \
 [![My Skills](https://skillicons.dev/icons?i=java,docker,maven,git,github,powershell,postman)](https://skillicons.dev)
 
