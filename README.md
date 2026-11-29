@@ -5,16 +5,21 @@ RestAssured API testing framework that automatically tests the API endpoints fro
 </p>
 
 <div align="center">
-
 [![Build](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml/badge.svg)](https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml)
 ![Docker](https://img.shields.io/badge/Docker-1.00.0-blue)
 ![Java](https://img.shields.io/badge/Java-26-blue)
 ![Maven](https://img.shields.io/badge/Maven-3.10.2-blue)
 ![Postman](https://img.shields.io/badge/Postman-12.38.6-blue)
 ![Git](https://img.shields.io/badge/Git-2.45.1-blue)
-
 </div>
 
+## Quick Start
+```
+# Builds the Docker image and then runs the container
+docker build -t spartaacademyapi Api-Test-Framework/src/main/resources/SpartaAcademyApp/SpartaAcademyAPI
+docker run -d --name spartaacademyapi -p 8080:8080 spartaacademyapi
+```
+Alternatively, the framework can be tested through GitHub Actions -> https://github.com/SteelMango/Api_sparta-testing-framework/actions/workflows/-api-tests.yml
 
 
 ## Dependancies POM.xml
@@ -101,16 +106,6 @@ RestAssured API testing framework that automatically tests the API endpoints fro
     </dependencies>
 
 </project>
-```
-
-## Building the Docker image
-```
-docker build -t spartaacademyapi Api-Test-Framework/src/main/resources/SpartaAcademyApp/SpartaAcademyAPI
-```
-
-## Running the Docker Container 
-```
-docker run -d --name spartaacademyapi -p 8080:8080 spartaacademyapi
 ```
 
 
