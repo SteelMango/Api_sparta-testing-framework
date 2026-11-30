@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b2eccdef-68a9-4fe7-be3b-345c6a4c1fd2" name="Changes" comment="remove file">
-      <change afterPath="$PROJECT_DIR$/Api-Test-Framework/src/main/resources/SpartaAcademyApp/workflowtest.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Api-Test-Framework/src/main/resources/SpartaAcademyApp/workflowtest.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Api-Test-Framework/src/main/resources/SpartaAcademyApp/workflowtest.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -141,7 +141,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "workflowTest",
+    "git-widget-placeholder": "#6 on workflowTest",
     "git.auto.fetch.suggestion.counter": "1",
     "kotlin-language-version-configured": "true",
     "nodejs_package_manager_path": "npm",
@@ -285,7 +285,8 @@
     <MESSAGE value="DOC: Readme removed pom" />
     <MESSAGE value="DOC: Readme updates" />
     <MESSAGE value="remove file" />
-    <option name="LAST_COMMIT_MESSAGE" value="remove file" />
+    <MESSAGE value="DOC: workflowtest.txt" />
+    <option name="LAST_COMMIT_MESSAGE" value="DOC: workflowtest.txt" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
