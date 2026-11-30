@@ -111,43 +111,43 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.tokenHelper.executor": "Run",
-    "Cucumber Java.Feature: delete_idSpartan.executor": "Run",
-    "Cucumber Java.Feature: get_idCourse.executor": "Run",
-    "Cucumber Java.Feature: post_spartan.executor": "Run",
-    "Cucumber Java.Feature: put_spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 009] Deleting a non-existent spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 010] Successfully deleting a spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 011] Get Spartan information based off valid id.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 013] Able to sucessfully get all spartan information.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 014] Successfully creates a new spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 015] Create a spartan with an already existing id.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 016] Update a valid Spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC - 017] Update an invalid Spartan.executor": "Run",
-    "Cucumber Java.Scenario: [TC-01] Valid details allows login.executor": "Run",
-    "Cucumber Java.Scenario: [TC-02] Invalid details prevents login.executor": "Run",
-    "Cucumber Java.Scenario: [TC-03] Successfully Check courses.executor": "Run",
-    "Cucumber Java.Scenario: [TC-04] Using letters.executor": "Run",
-    "Cucumber Java.Scenario: [TC-05] Using negative number.executor": "Run",
-    "Cucumber Java.Scenario: [TC-06] Using invalid character.executor": "Run",
-    "Cucumber Java.Scenario: [TC-07] Find course with invalid ID.executor": "Run",
-    "Cucumber Java.Scenario: [TC-08] Find course with valid ID.executor": "Run",
-    "JUnit.features in Api-Test-Framework.executor": "Run",
-    "JUnit.resources in Api-Test-Framework.executor": "Run",
-    "Maven.Api-Test-Framework [test].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "#6 on workflowTest",
-    "git.auto.fetch.suggestion.counter": "1",
-    "kotlin-language-version-configured": "true",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settings.project.statistic.project.settings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.tokenHelper.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: delete_idSpartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: get_idCourse.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: post_spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Feature: put_spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 009] Deleting a non-existent spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 010] Successfully deleting a spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 011] Get Spartan information based off valid id.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 013] Able to sucessfully get all spartan information.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 014] Successfully creates a new spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 015] Create a spartan with an already existing id.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 016] Update a valid Spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC - 017] Update an invalid Spartan.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-01] Valid details allows login.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-02] Invalid details prevents login.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-03] Successfully Check courses.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-04] Using letters.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-05] Using negative number.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-06] Using invalid character.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-07] Find course with invalid ID.executor&quot;: &quot;Run&quot;,
+    &quot;Cucumber Java.Scenario: [TC-08] Find course with valid ID.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.features in Api-Test-Framework.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.resources in Api-Test-Framework.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Api-Test-Framework [test].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;#6 on workflowTest&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;1&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.statistic.project.settings&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="JUnit.resources in Api-Test-Framework">
     <configuration name="Scenario: [TC - 014] Successfully creates a new spartan" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="7" />
